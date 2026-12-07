@@ -180,7 +180,7 @@ sudo dfu-util -a uboot-extra-env.dfu -U ./uboot-extra-env.dfu
 
 
 
-### 支持两手两发模式
+### 支持两收两发模式
 
 如果要使用 2r2t 模式，需要进入系统并运行以下命令将模式配置写入 nor flash。**但是 SD 卡启动模式和 QSPI 启动模式略有不同**
 
